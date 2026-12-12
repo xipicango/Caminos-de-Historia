@@ -1,0 +1,15 @@
+{
+  "name": "Caminos de Historia",
+  "short_name": "Historia",
+  "description": "Cuento de aventuras para aprender historia de España en familia.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3e6c9",
+  "theme_color": "#0e2038",
+  "lang": "es",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
